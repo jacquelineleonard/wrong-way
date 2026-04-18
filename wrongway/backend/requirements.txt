@@ -1,0 +1,13 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+osmnx==1.9.4
+geopandas==1.0.1
+shapely==2.0.6
+networkx==3.3
+pandas==2.2.2
+numpy==1.26.4
+pydantic==2.9.2
+python-multipart==0.0.9
+gpxpy==1.6.2
+scikit-learn==1.5.2
+websockets==13.1

@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "100 Feet Road metro works",
+        "active": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.6380, 12.9720],
+          [77.6425, 12.9720],
+          [77.6425, 12.9745],
+          [77.6380, 12.9745],
+          [77.6380, 12.9720]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CMH Road utility dig",
+        "active": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.6440, 12.9760],
+          [77.6470, 12.9760],
+          [77.6470, 12.9780],
+          [77.6440, 12.9780],
+          [77.6440, 12.9760]
+        ]]
+      }
+    }
+  ]
+}
